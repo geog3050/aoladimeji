@@ -26,7 +26,7 @@ The project uses publicly available demographic, geographic, transportation and 
 | Municipal population estimates | Census Population Estimates Program | 2024 | `iowa_city_population_2024.csv` |
 | EV charging infrastructure | Alternative Fuels Data Center | December 11, 2026 | `iowa_ev_charging_stations.csv` |
 | Driving road network | OpenStreetMap via OSMnx | December 11, 2026 | `driving_network.graphml` |
-| Snapshot dates are based on the creation timestamps of the project input files
+Snapshot dates are based on the creation timestamps of the project input files
 ### Data Download Sources
 
 - 2020 Iowa Census blocks: https://www2.census.gov/geo/tiger/TIGER2020/TABBLOCK20/tl_2020_19_tabblock20.zip
