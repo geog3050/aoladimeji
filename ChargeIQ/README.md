@@ -44,9 +44,6 @@ The ACS dataset contains total population estimates (`B01003_001E`) and margins 
 Charging infrastructure records are filtered to retain operational, publicly accessible stations with at least one Level 2 charging port.
 
 The original input datasets and cached driving network are to be provided separately in the designated GISIL drive student folder because of GitHub file-size restrictions. These snapshots should be used to reproduce the reported results.
-### Data Availability
-
-### Data Availability
 
 ### Data Availability
 
