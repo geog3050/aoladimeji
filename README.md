@@ -38,7 +38,7 @@ This repository contains my assignments, selected quizzes and final project for 
 
 | Coursework | Description |
 |---|---|
-| [Assignment 1](aoladimeji_assignment_1.py) | Python programming and algorithm development |
+| [Assignment 1](Assignment1/) | Python programming and algorithm development |
 | [Assignment 2](Assignment2/) | ArcPy-based feature class processing, attribute inspection, geodatabase management and attribute joins |
 | [Assignment 3](Assignment3/) | Automated geospatial data processing and analysis |
 
