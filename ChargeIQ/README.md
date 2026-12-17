@@ -160,6 +160,7 @@ The analytical workflow is divided into 26 reusable Python modules located in `s
 | `optimization_validation.py` | Compares greedy optimization results with exact mixed-integer linear programming solutions. |
 | `candidate_sensitivity.py` | Evaluates optimization sensitivity to alternative candidate spacing values. |
 | `final_validation.py` | Evaluates optimization tie-breaking methods and potential network boundary effects. |
+| `study_area_map.py` | Generates a study area map showing municipal boundaries, the driving road network and existing public Level 2 EV charging stations. |
 
 ### Supplementary Scripts
 
@@ -314,6 +315,10 @@ python combine_optimized_map.py
 python combine_expansion_map.py
 python combine_improvement_charts.py
 python combine_cross_threshold.py
+The study area mapping script generates a standalone
+cartographic map using the existing processed spatial
+datasets and cached driving network.
+python study_area_map.py
 ```
 
 These scripts generate additional sensitivity results and combined report figures without replacing the reference optimization results.
@@ -344,6 +349,8 @@ Selected principal outputs include:
 | `outputs/tables/optimization_validation.csv` | Greedy and exact optimization comparisons |
 | `outputs/tables/candidate_spacing_comparison.csv` | Candidate spacing sensitivity results |
 | `outputs/tables/network_boundary_summary.csv` | Network boundary diagnostics |
+| `outputs/maps/study_area_map.png` | High-resolution study area map showing municipal boundaries, roads and existing charging stations |
+| `outputs/maps/study_area_map.pdf` | PDF version of the study area map |
 
 Maps and figures are exported in PNG and PDF formats. Spatial datasets are primarily stored in GeoPackage format, while the candidate-to-demand distance matrix is stored in compressed NumPy format.
 
