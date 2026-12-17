@@ -46,8 +46,8 @@ This repository contains my assignments, selected quizzes and final project for 
 
 | Coursework | Description |
 |---|---|
-| Quiz 3: Logical Reasoning and Conditionals | Logical reasoning, Boolean expressions and conditional statements in Python |
-| Quiz 5: Data Structures and Lookups | Python data structures, data organization and lookup operations |
+| [Quiz 3: Logical Reasoning and Conditionals](Quizzes/Quiz_3.pdf) | Evaluation of conditional statements, logical expressions and edge cases in Python |
+| [Quiz 5: Data Structures and Lookups](Quizzes/Quiz5/) | Python data structures, data organization and lookup operations |
 
 ## Featured Project: ChargeIQ
 
